@@ -25,7 +25,7 @@ The second question matters because a virus can look 99% the same as a known one
 
 ## How to run
 
-1. Open `coronavirus_mpro_early_warning.ipynb` in Google Colab (upload it, or open it from GitHub).
+1. Open `Mpro_Drug_Spot_Score` in Google Colab (upload it, or open it from GitHub).
 2. Change the email in the first code cell to your own (NCBI asks for it).
 3. Choose **Runtime -> Run all**. The drift step takes 5 to 10 minutes. Set `RUN_DRIFT = False` to skip it.
 
